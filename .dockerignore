@@ -1,0 +1,12 @@
+.git
+.gitignore
+*.zip
+**/preuves/
+**/incident/
+**/récupération/
+**/test-restauration/
+**/travail/
+**/Reference/
+README.md
+Jenkinsfile
+k8s/
